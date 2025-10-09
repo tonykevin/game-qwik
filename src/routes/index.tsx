@@ -4,7 +4,7 @@ import type { DocumentHead } from "@builder.io/qwik-city";
 export default component$(() => {
   return (
     <>
-      <h1>Game</h1>
+      <h1 class="text-3xl text-blue-500 font-bold">Game</h1>
     </>
   );
 });
