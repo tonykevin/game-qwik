@@ -1,20 +1,26 @@
-import { component$ } from "@builder.io/qwik";
-import type { DocumentHead } from "@builder.io/qwik-city";
+import { component$ } from '@builder.io/qwik';
+import type { DocumentHead } from '@builder.io/qwik-city';
 
 export default component$(() => {
   return (
     <>
-      <h1 class="text-3xl text-blue-500 font-bold">Game</h1>
+      <header>
+        <div class="container mx-auto">
+          <a href="#" class="text-3xl font-bold text-green-500">
+            GAMER
+          </a>
+        </div>
+      </header>
     </>
   );
 });
 
 export const head: DocumentHead = {
-  title: "Game",
+  title: 'Game',
   meta: [
     {
-      name: "description",
-      content: "Game news",
+      name: 'description',
+      content: 'Game news',
     },
   ],
 };
