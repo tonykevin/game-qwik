@@ -1,4 +1,9 @@
 import { component$ } from '@builder.io/qwik';
+import popular1 from '@assets/popular-1.jpg';
+import popular2 from '@assets/popular-2.jpg';
+import popular3 from '@assets/popular-3.jpg';
+import popular4 from '@assets/popular-4.jpg';
+import footerSlider from '@assets/slider-footer.jpg';
 
 export default component$(() => {
   return (
@@ -70,16 +75,7 @@ export default component$(() => {
             <li class="c-popular-list__item">
               <div class="c-popular-list__image-container">
                 <a class="c-popular-list__image-link" href="#">
-                  <img
-                    data-image-component="true"
-                    alt="popular post 1"
-                    loading="lazy"
-                    decoding="async"
-                    fetchpriority="auto"
-                    width="75"
-                    height="75"
-                    class="u-full-image"
-                  />{' '}
+                  <img class="u-full-image" src={popular1} alt="popular 1" />
                 </a>
               </div>
               <div class="c-popular-list__details">
@@ -104,17 +100,7 @@ export default component$(() => {
             <li class="c-popular-list__item">
               <div class="c-popular-list__image-container">
                 <a class="c-popular-list__image-link" href="#">
-                  <img
-                    src="/_image?href=%2F%40fs%2Fhome%2Ftony%2FProjects%2Fstyles%2Fgamer-star%2Fsrc%2Fassets%2Fpopular-2.jpg%3ForigWidth%3D75%26origHeight%3D75%26origFormat%3Djpg&amp;w=75&amp;h=75&amp;f=webp"
-                    data-image-component="true"
-                    alt="popular post 2"
-                    loading="lazy"
-                    decoding="async"
-                    fetchpriority="auto"
-                    width="75"
-                    height="75"
-                    class="u-full-image"
-                  />{' '}
+                  <img class="u-full-image" src={popular2} alt="popular 2" />
                 </a>
               </div>
               <div class="c-popular-list__details">
@@ -139,17 +125,7 @@ export default component$(() => {
             <li class="c-popular-list__item">
               <div class="c-popular-list__image-container">
                 <a class="c-popular-list__image-link" href="#">
-                  <img
-                    src="/_image?href=%2F%40fs%2Fhome%2Ftony%2FProjects%2Fstyles%2Fgamer-star%2Fsrc%2Fassets%2Fpopular-3.jpg%3ForigWidth%3D75%26origHeight%3D75%26origFormat%3Djpg&amp;w=75&amp;h=75&amp;f=webp"
-                    data-image-component="true"
-                    alt="popular post 3"
-                    loading="lazy"
-                    decoding="async"
-                    fetchpriority="auto"
-                    width="75"
-                    height="75"
-                    class="u-full-image"
-                  />{' '}
+                  <img class="u-full-image" src={popular3} alt="popular 3" />
                 </a>
               </div>
               <div class="c-popular-list__details">
@@ -174,17 +150,7 @@ export default component$(() => {
             <li class="c-popular-list__item">
               <div class="c-popular-list__image-container">
                 <a class="c-popular-list__image-link" href="#">
-                  <img
-                    src="/_image?href=%2F%40fs%2Fhome%2Ftony%2FProjects%2Fstyles%2Fgamer-star%2Fsrc%2Fassets%2Fpopular-4.jpg%3ForigWidth%3D75%26origHeight%3D75%26origFormat%3Djpg&amp;w=75&amp;h=75&amp;f=webp"
-                    data-image-component="true"
-                    alt="popular post 4"
-                    loading="lazy"
-                    decoding="async"
-                    fetchpriority="auto"
-                    width="75"
-                    height="75"
-                    class="u-full-image"
-                  />{' '}
+                  <img class="u-full-image" src={popular4} alt="popular 4" />
                 </a>
               </div>
               <div class="c-popular-list__details">
@@ -212,15 +178,9 @@ export default component$(() => {
           <h3 class="c-footer__subtitle">Último post</h3>
           <div class="c-footer__slider">
             <img
-              src="/_image?href=%2F%40fs%2Fhome%2Ftony%2FProjects%2Fstyles%2Fgamer-star%2Fsrc%2Fassets%2Fslider-footer.jpg%3ForigWidth%3D330%26origHeight%3D220%26origFormat%3Djpg&amp;w=330&amp;h=220&amp;f=webp"
-              data-image-component="true"
-              alt="footer slider"
-              loading="lazy"
-              decoding="async"
-              fetchpriority="auto"
-              width="330"
-              height="220"
               class="c-footer-slider__image u-full-image"
+              src={footerSlider}
+              alt="popular 1"
             />
             <div class="c-footer-slider__info">
               <h4 class="c-slider__footer-category">Juegos</h4>{' '}
