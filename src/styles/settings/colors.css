@@ -1,0 +1,23 @@
+/*------------------------------------*\
+  # COLORS
+\*------------------------------------*/
+
+@theme {
+  --color-primary-color: #fff;
+  --color-secondary-color: #329153;
+  --color-bg-navbar: #333946;
+  --color-border-list: rgba(255 255 255 / .3);
+  --color-hover-submenu-item: rgba(0 0 0 / .05);
+  --color-shadow: rgba(0 0 0 / .1);
+  --color-bg-marquee: #eee;
+  --color-text-marquee: #7c7c7c;
+  --color-border-post: #efefef;
+  --color-highlight-date: #b8b8b8;
+  --color-bg-aside: #f5f5f5;
+  --color-social-light-blue: #2fc2ef;
+  --color-social-blue: #4c66a4;
+  --color-social-red: #cc181e;
+  --color-social-pink: #ea4c89;
+  --color-social-yellow: #f4a62a;
+  --color-main-footer: #222;
+}

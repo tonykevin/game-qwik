@@ -3,4 +3,5 @@
 \*------------------------------------*/
 
 .c-footer {
+  @apply bg-main-footer text-primary-color;
 }
