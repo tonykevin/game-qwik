@@ -9,7 +9,7 @@ export default component$(() => {
   return (
     <footer class="c-footer">
       <div class="c-footer__container">
-        <section class="c-footer__left-container">
+        <section class="c-footer__left-container flex-1">
           <div class="c-footer__about">
             <h3 class="c-footer__subtitle">Sobre nosotros</h3>{' '}
             <p class="c-footer__description">
@@ -67,7 +67,7 @@ export default component$(() => {
             </div>
           </div>
         </section>
-        <section class="c-footer__center-container">
+        <section class="c-footer__center-container flex-1">
           <h3 class="c-footer__subtitle c-footer__subtitle--center">
             Post populares
           </h3>
@@ -174,7 +174,7 @@ export default component$(() => {
             </li>
           </ul>
         </section>
-        <section class="c-footer__right-container">
+        <section class="c-footer__right-container flex-1">
           <h3 class="c-footer__subtitle">Último post</h3>
           <div class="c-footer__slider">
             <img

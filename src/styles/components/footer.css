@@ -5,3 +5,15 @@
 .c-footer {
   @apply bg-main-footer text-primary-color;
 }
+
+.c-footer__container {
+  @apply container mx-auto flex flex-wrap p-8 gap-8;
+}
+
+.c-footer__subtitle {
+  @apply text-secondary-color font-bold text-xl mb-3;
+}
+
+.c-footer__description {
+  @apply mb-3 text-lg;
+}
