@@ -1,0 +1,139 @@
+import { component$ } from '@builder.io/qwik';
+import popular1 from '@assets/popular-1.jpg';
+import popular2 from '@assets/popular-2.jpg';
+import popular3 from '@assets/popular-3.jpg';
+import popular4 from '@assets/popular-4.jpg';
+
+export default component$(() => {
+  return (
+    <section class="c-footer__center-container flex-1">
+      <h3 class="c-footer__subtitle">Post populares</h3>
+      <ul class="c-popular-list">
+        <li class="c-popular-list__item">
+          <div class="c-popular-list__image-container">
+            <a class="c-popular-list__image-link" href="#">
+              <img
+                width={75}
+                height={75}
+                class="h-full w-full object-cover"
+                src={popular1}
+                alt="popular 1"
+              />
+            </a>
+          </div>
+          <div class="c-popular-list__details grow">
+            <h4 class="c-popular-list__title">Mejor juego del año</h4>
+            <div class="c-popular-list__info-container">
+              <a class="c-popular-list__author" href="#">
+                Victor Robles
+              </a>
+              <div class="c-popular-list__info-meta">
+                <div class="c-popular-list__views">
+                  <i class="fa-solid fa-eye"></i>{' '}
+                  <span class="c-popular-list__views-number">1620</span>
+                </div>
+                <div class="c-popular-list__comments">
+                  <i class="fa-solid fa-comment"></i>{' '}
+                  <span class="c-popular-list__commets-number">10</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="c-popular-list__item">
+          <div class="c-popular-list__image-container">
+            <a class="c-popular-list__image-link" href="#">
+              <img
+                width={75}
+                height={75}
+                class="h-full w-full object-cover"
+                src={popular2}
+                alt="popular 2"
+              />
+            </a>
+          </div>
+          <div class="c-popular-list__details grow">
+            <h4 class="c-popular-list__title">Mejor juego del año</h4>
+            <div class="c-popular-list__info-container">
+              <a class="c-popular-list__author" href="#">
+                Victor Robles
+              </a>
+              <div class="c-popular-list__info-meta">
+                <div class="c-popular-list__views">
+                  <i class="fa-solid fa-eye"></i>{' '}
+                  <span class="c-popular-list__views-number">9000</span>
+                </div>
+                <div class="c-popular-list__comments">
+                  <i class="fa-solid fa-comment"></i>{' '}
+                  <span class="c-popular-list__commets-number">9</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="c-popular-list__item">
+          <div class="c-popular-list__image-container">
+            <a class="c-popular-list__image-link" href="#">
+              <img
+                width={75}
+                height={75}
+                class="h-full w-full object-cover"
+                src={popular3}
+                alt="popular 3"
+              />
+            </a>
+          </div>
+          <div class="c-popular-list__details grow">
+            <h4 class="c-popular-list__title">Mejor juego del año</h4>
+            <div class="c-popular-list__info-container">
+              <a class="c-popular-list__author" href="#">
+                Victor Robles
+              </a>
+              <div class="c-popular-list__info-meta">
+                <div class="c-popular-list__views">
+                  <i class="fa-solid fa-eye"></i>{' '}
+                  <span class="c-popular-list__views-number">2000</span>
+                </div>
+                <div class="c-popular-list__comments">
+                  <i class="fa-solid fa-comment"></i>{' '}
+                  <span class="c-popular-list__commets-number">3</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="c-popular-list__item">
+          <div class="c-popular-list__image-container">
+            <a class="c-popular-list__image-link" href="#">
+              <img
+                width={75}
+                height={75}
+                class="h-full w-full object-cover"
+                src={popular4}
+                alt="popular 4"
+              />
+            </a>
+          </div>
+          <div class="c-popular-list__details grow">
+            <h4 class="c-popular-list__title">Mejor juego del año</h4>
+            <div class="c-popular-list__info-container">
+              <a class="c-popular-list__author" href="#">
+                Victor Robles
+              </a>
+              <div class="c-popular-list__info-meta">
+                <div class="c-popular-list__views">
+                  <i class="fa-solid fa-eye"></i>{' '}
+                  <span class="c-popular-list__views-number">3453</span>
+                </div>
+                <div class="c-popular-list__comments">
+                  <i class="fa-solid fa-comment"></i>{' '}
+                  <span class="c-popular-list__commets-number">15</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </section>
+  );
+});
