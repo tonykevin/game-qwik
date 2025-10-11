@@ -1,3 +1,27 @@
 /*------------------------------------*\
   # POPULAR-LIST
 \*------------------------------------*/
+
+.c-popular-list {
+  @apply flex flex-col gap-4;
+}
+
+.c-popular-list__item {
+  @apply flex gap-3;
+}
+
+.c-popular-list__title {
+  @apply mb-2 font-bold;
+}
+
+.c-popular-list__info-container {
+  @apply flex justify-between;
+}
+
+.c-popular-list__author {
+  @apply text-secondary-color;
+}
+
+.c-popular-list__info-meta {
+  @apply flex gap-3;
+}

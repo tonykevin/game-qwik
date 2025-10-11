@@ -68,17 +68,21 @@ export default component$(() => {
           </div>
         </section>
         <section class="c-footer__center-container flex-1">
-          <h3 class="c-footer__subtitle c-footer__subtitle--center">
-            Post populares
-          </h3>
+          <h3 class="c-footer__subtitle">Post populares</h3>
           <ul class="c-popular-list">
             <li class="c-popular-list__item">
               <div class="c-popular-list__image-container">
                 <a class="c-popular-list__image-link" href="#">
-                  <img class="u-full-image" src={popular1} alt="popular 1" />
+                  <img
+                    width={75}
+                    height={75}
+                    class="h-full w-full object-cover"
+                    src={popular1}
+                    alt="popular 1"
+                  />
                 </a>
               </div>
-              <div class="c-popular-list__details">
+              <div class="c-popular-list__details grow">
                 <h4 class="c-popular-list__title">Mejor juego del año</h4>
                 <div class="c-popular-list__info-container">
                   <a class="c-popular-list__author" href="#">
@@ -100,10 +104,16 @@ export default component$(() => {
             <li class="c-popular-list__item">
               <div class="c-popular-list__image-container">
                 <a class="c-popular-list__image-link" href="#">
-                  <img class="u-full-image" src={popular2} alt="popular 2" />
+                  <img
+                    width={75}
+                    height={75}
+                    class="h-full w-full object-cover"
+                    src={popular2}
+                    alt="popular 2"
+                  />
                 </a>
               </div>
-              <div class="c-popular-list__details">
+              <div class="c-popular-list__details grow">
                 <h4 class="c-popular-list__title">Mejor juego del año</h4>
                 <div class="c-popular-list__info-container">
                   <a class="c-popular-list__author" href="#">
@@ -125,10 +135,16 @@ export default component$(() => {
             <li class="c-popular-list__item">
               <div class="c-popular-list__image-container">
                 <a class="c-popular-list__image-link" href="#">
-                  <img class="u-full-image" src={popular3} alt="popular 3" />
+                  <img
+                    width={75}
+                    height={75}
+                    class="h-full w-full object-cover"
+                    src={popular3}
+                    alt="popular 3"
+                  />
                 </a>
               </div>
-              <div class="c-popular-list__details">
+              <div class="c-popular-list__details grow">
                 <h4 class="c-popular-list__title">Mejor juego del año</h4>
                 <div class="c-popular-list__info-container">
                   <a class="c-popular-list__author" href="#">
@@ -150,10 +166,16 @@ export default component$(() => {
             <li class="c-popular-list__item">
               <div class="c-popular-list__image-container">
                 <a class="c-popular-list__image-link" href="#">
-                  <img class="u-full-image" src={popular4} alt="popular 4" />
+                  <img
+                    width={75}
+                    height={75}
+                    class="h-full w-full object-cover"
+                    src={popular4}
+                    alt="popular 4"
+                  />
                 </a>
               </div>
-              <div class="c-popular-list__details">
+              <div class="c-popular-list__details grow">
                 <h4 class="c-popular-list__title">Mejor juego del año</h4>
                 <div class="c-popular-list__info-container">
                   <a class="c-popular-list__author" href="#">
@@ -178,6 +200,8 @@ export default component$(() => {
           <h3 class="c-footer__subtitle">Último post</h3>
           <div class="c-footer__slider">
             <img
+              width={330}
+              height={220}
               class="c-footer-slider__image u-full-image"
               src={footerSlider}
               alt="popular 1"
