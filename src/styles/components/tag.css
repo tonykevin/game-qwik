@@ -2,4 +2,6 @@
   # TAG
 \*------------------------------------*/
 
-.c-tag {}
+.c-tag {
+  @apply bg-secondary-color px-2 py-0.5;
+}

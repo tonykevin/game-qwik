@@ -21,47 +21,47 @@ export default component$(() => {
           </div>
           <div class="c-footer__tags">
             <h3 class="c-footer__subtitle">Etiquetas</h3>
-            <div class="c-tags__container">
-              <a href="#" class="c-tags__tag">
+            <div class="c-footer__tags-container">
+              <a href="#" class="c-tag">
                 Aventura
               </a>{' '}
-              <a href="#" class="c-tags__tag">
+              <a href="#" class="c-tag">
                 Lucha
               </a>
-              <a href="#" class="c-tags__tag">
+              <a href="#" class="c-tag">
                 Plataformas
               </a>{' '}
-              <a href="#" class="c-tags__tag">
+              <a href="#" class="c-tag">
                 RPG
               </a>{' '}
-              <a href="#" class="c-tags__tag">
+              <a href="#" class="c-tag">
                 Mundo Libre
               </a>{' '}
-              <a href="#" class="c-tags__tag">
+              <a href="#" class="c-tag">
                 Shooter
               </a>{' '}
-              <a href="#" class="c-tags__tag">
+              <a href="#" class="c-tag">
                 Survival
               </a>{' '}
-              <a href="#" class="c-tags__tag">
+              <a href="#" class="c-tag">
                 Aventura
               </a>{' '}
-              <a href="#" class="c-tags__tag">
+              <a href="#" class="c-tag">
                 Lucha
               </a>{' '}
-              <a href="#" class="c-tags__tag">
+              <a href="#" class="c-tag">
                 Plataformas
               </a>{' '}
-              <a href="#" class="c-tags__tag">
+              <a href="#" class="c-tag">
                 RPG
               </a>{' '}
-              <a href="#" class="c-tags__tag">
+              <a href="#" class="c-tag">
                 Mundo Libre
               </a>{' '}
-              <a href="#" class="c-tags__tag">
+              <a href="#" class="c-tag">
                 Shooter
               </a>{' '}
-              <a href="#" class="c-tags__tag">
+              <a href="#" class="c-tag">
                 Survival
               </a>
             </div>

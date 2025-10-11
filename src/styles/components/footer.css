@@ -17,3 +17,7 @@
 .c-footer__description {
   @apply mb-3 text-lg;
 }
+
+.c-footer__tags-container {
+  @apply flex flex-wrap gap-2.5;
+}
