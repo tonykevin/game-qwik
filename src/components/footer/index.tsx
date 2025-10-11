@@ -3,6 +3,7 @@ import { component$ } from '@builder.io/qwik';
 import LeftContainer from '@components/footer/left-container';
 import CenterContainer from '@components/footer/center-container';
 import RightContainer from '@components/footer/right-container';
+import Copyright from '@components/footer/copyright';
 
 export default component$(() => {
   return (
@@ -12,11 +13,7 @@ export default component$(() => {
         <CenterContainer />
         <RightContainer />
       </div>
-      <section class="c-footer__copyright">
-        <div class="c-footer__text-container">
-          copyright © 2014 Todos los derechos reservados Victor Robles web
-        </div>
-      </section>
+      <Copyright />
     </footer>
   );
 });
