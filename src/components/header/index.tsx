@@ -2,7 +2,7 @@ import { component$ } from '@builder.io/qwik';
 
 export default component$(() => {
   return (
-    <header>
+    <header class="p-6">
       <div class="container mx-auto">
         <a href="#" class="text-3xl font-bold text-green-500">
           <svg width={150} viewBox="0 0 65.6 16">

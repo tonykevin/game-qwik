@@ -1,0 +1,7 @@
+/*------------------------------------*\
+  # DECORATION-BAR
+\*------------------------------------*/
+
+.o-decoration-bar {
+  @apply before:block before:content-[''] before:h-6 before:w-full before:bg-secondary-color;
+}
