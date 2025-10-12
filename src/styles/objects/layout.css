@@ -1,3 +1,7 @@
 /*------------------------------------*\
   # LAYOUT
 \*------------------------------------*/
+
+.o-layout__marquee {
+  @apply bg-bg-marquee flex gap-5 overflow-clip px-1.5 py-1;
+}

@@ -1,3 +1,4 @@
 @import "./settings" layer(base);
 
+@import "./objects" layer(components);
 @import "./components" layer(components);

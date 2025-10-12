@@ -1,0 +1,19 @@
+/*------------------------------------*\
+  # MARQUEE
+\*------------------------------------*/
+
+.c-marquee__header-title {
+  @apply whitespace-nowrap bg-secondary-color text-primary-color uppercase text-sm p-1;
+}
+
+.c-marquee__list {
+  @apply flex gap-30 items-center;
+}
+
+.c-marquee__item {
+  @apply first-of-type:ml-10;
+}
+
+.c-marquee__link {
+  @apply flex gap-1 items-center whitespace-nowrap font-bold text-text-marquee before:content-['+'] before:text-secondary-color before:text-lg;
+}
